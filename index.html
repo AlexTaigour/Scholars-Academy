@@ -107,7 +107,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdr
 .hero-card span{display:block;font-size:.8125rem;color:var(--text-body);line-height:1.4;margin-top:3px}
 .hero-card.c1{left:-89px;bottom:55px}
 .hero-card.c2{right:-89px;top:144px}
-.hero-scroll-hint{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:8px;color:#ccfbf1;font-size:.8125rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.hero-scroll-hint{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:8px;color:#ccfbf1;font-size:.8125rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
 .hero-scroll-hint .chev{width:20px;height:20px;border-right:2px solid var(--accent-500);border-bottom:2px solid var(--accent-500);transform:rotate(45deg);animation:bob 1.8s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:rotate(45deg) translate(0,0)}50%{transform:rotate(45deg) translate(4px,4px)}}
 @media (max-width:1024px){
@@ -352,6 +352,7 @@ footer{background:var(--neutral-900);color:#cbd5e1;padding:55px 0 34px;margin-to
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
   .reveal{opacity:1;transform:none;filter:none}
+  .hero-scroll-hint{display:none}
 }
 </style>
 </head>
